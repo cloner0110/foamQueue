@@ -70,8 +70,11 @@ foamQueue --me --json
 Example:
 
 ```text
+$ foamQueue --me
 JOBID      CORES STATE      CASE                                     PROGRESS                   PCT           TIME NAME
 3310          24 RUNNING    mimic3-H070T25/flexibleStem-Smaller      [#################---]   85.0%     33.9881/40 flexStem_1
+3311          24 RUNNING    mimic3-H070T25/flexibleStem-Larger       [######--------------]   30.0%          12/40 flexStem_2
+3298           ? PENDING    ?                                        [????????????????????]       ?              ? cavity_base
 ```
 
 ## What It Reads
